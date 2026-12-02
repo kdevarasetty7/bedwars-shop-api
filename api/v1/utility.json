@@ -1,0 +1,14 @@
+{
+  "category": "utility",
+  "count": 8,
+  "items": [
+    { "id": "gapple", "name": "Golden Apple", "category": "utility", "qty": 1, "cost": 3, "currency": "gold", "description": "Instant Absorption hearts and Regeneration II." },
+    { "id": "fireball", "name": "Fireball", "category": "utility", "qty": 1, "cost": 40, "currency": "iron", "description": "Long-range knockback projectile and wool breaker." },
+    { "id": "tnt", "name": "TNT", "category": "utility", "qty": 1, "cost": 4, "currency": "gold", "description": "4-second fuse explosive for breaching wool/wood/endstone." },
+    { "id": "ender_pearl", "name": "Ender Pearl", "category": "utility", "qty": 1, "cost": 4, "currency": "emerald", "description": "Instant teleport to enemy islands or clutch saves." },
+    { "id": "water_bucket", "name": "Water Bucket", "category": "utility", "qty": 1, "cost": 3, "currency": "gold", "description": "Nullifies TNT blasts and prevents fall damage." },
+    { "id": "bridge_egg", "name": "Bridge Egg", "category": "utility", "qty": 1, "cost": 1, "currency": "emerald", "description": "Builds an instant wool bridge along its flight path." },
+    { "id": "magic_milk", "name": "Magic Milk", "category": "utility", "qty": 1, "cost": 4, "currency": "gold", "description": "Prevents triggering enemy base traps for 30 seconds." },
+    { "id": "sponge", "name": "Sponge", "category": "utility", "qty": 4, "cost": 3, "currency": "gold", "description": "Drains enemy water defenses." }
+  ]
+}
