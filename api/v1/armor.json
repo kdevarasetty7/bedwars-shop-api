@@ -1,0 +1,9 @@
+{
+  "category": "armor",
+  "count": 3,
+  "items": [
+    { "id": "chainmail_armor", "name": "Permanent Chainmail Armor", "category": "armor", "qty": 1, "cost": 30, "currency": "iron", "description": "Permanent leggings and boots upgrade." },
+    { "id": "iron_armor", "name": "Permanent Iron Armor", "category": "armor", "qty": 1, "cost": 12, "currency": "gold", "description": "Permanent mid-tier protection." },
+    { "id": "diamond_armor", "name": "Permanent Diamond Armor", "category": "armor", "qty": 1, "cost": 6, "currency": "emerald", "description": "Maximum permanent armor tier." }
+  ]
+}
