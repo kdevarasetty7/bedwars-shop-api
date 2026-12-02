@@ -1,0 +1,14 @@
+{
+  "category": "upgrades",
+  "count": 8,
+  "items": [
+    { "id": "sharpness", "name": "Sharpened Swords", "category": "upgrades", "qty": 1, "cost": 4, "currency": "diamond", "description": "Permanent Sharpness I on all team swords." },
+    { "id": "protection_1", "name": "Reinforced Armor I", "category": "upgrades", "qty": 1, "cost": 2, "currency": "diamond", "description": "Protection I on all team armor." },
+    { "id": "protection_2", "name": "Reinforced Armor II", "category": "upgrades", "qty": 1, "cost": 4, "currency": "diamond", "description": "Protection II on all team armor." },
+    { "id": "haste_1", "name": "Maniac Miner I", "category": "upgrades", "qty": 1, "cost": 2, "currency": "diamond", "description": "Permanent Haste I for faster block breaking." },
+    { "id": "iron_forge", "name": "Iron Forge (+50%)", "category": "upgrades", "qty": 1, "cost": 2, "currency": "diamond", "description": "Increases base Iron & Gold spawn rate by 50%." },
+    { "id": "heal_pool", "name": "Heal Pool", "category": "upgrades", "qty": 1, "cost": 1, "currency": "diamond", "description": "Creates a Regeneration field around your base." },
+    { "id": "miner_fatigue", "name": "Miner Fatigue Trap", "category": "upgrades", "qty": 1, "cost": 1, "currency": "diamond", "description": "Inflicts Mining Fatigue for 10s when an enemy enters base." },
+    { "id": "its_a_trap", "name": "Blindness & Slowness Trap", "category": "upgrades", "qty": 1, "cost": 1, "currency": "diamond", "description": "Blinds and slows invading enemies for 8s." }
+  ]
+}
