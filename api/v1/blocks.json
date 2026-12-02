@@ -1,0 +1,13 @@
+{
+  "category": "blocks",
+  "count": 7,
+  "items": [
+    { "id": "wool", "name": "Wool", "category": "blocks", "qty": 16, "cost": 4, "currency": "iron", "description": "Fastest bridging and outer shell block." },
+    { "id": "terracotta", "name": "Hardened Clay", "category": "blocks", "qty": 16, "cost": 12, "currency": "iron", "description": "Basic solid block resistant to bare hands." },
+    { "id": "blast_glass", "name": "Blast-Proof Glass", "category": "blocks", "qty": 4, "cost": 12, "currency": "iron", "description": "Completely blocks TNT and Fireball explosions." },
+    { "id": "endstone", "name": "End Stone", "category": "blocks", "qty": 12, "cost": 24, "currency": "iron", "description": "High blast resistance; requires a pickaxe." },
+    { "id": "ladder", "name": "Ladder", "category": "blocks", "qty": 8, "cost": 4, "currency": "iron", "description": "Prevents fall damage and slows bridge climbs." },
+    { "id": "oak_planks", "name": "Oak Wood Planks", "category": "blocks", "qty": 16, "cost": 4, "currency": "gold", "description": "Strong early-game inner layer against rushers without axes." },
+    { "id": "obsidian", "name": "Obsidian", "category": "blocks", "qty": 4, "cost": 4, "currency": "emerald", "description": "Maximum bed defense; requires Diamond Pickaxe." }
+  ]
+}
