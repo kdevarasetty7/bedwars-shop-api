@@ -1,0 +1,10 @@
+{
+  "category": "ranged",
+  "count": 4,
+  "items": [
+    { "id": "arrow", "name": "Arrows", "category": "ranged", "qty": 6, "cost": 2, "currency": "gold", "description": "Ammunition for any bow." },
+    { "id": "bow", "name": "Bow", "category": "ranged", "qty": 1, "cost": 12, "currency": "gold", "description": "Standard ranged bridge control." },
+    { "id": "power_bow", "name": "Bow (Power I)", "category": "ranged", "qty": 1, "cost": 20, "currency": "gold", "description": "Increased arrow damage." },
+    { "id": "punch_bow", "name": "Bow (Power I, Punch I)", "category": "ranged", "qty": 1, "cost": 6, "currency": "emerald", "description": "High knockback and damage for mid control." }
+  ]
+}
