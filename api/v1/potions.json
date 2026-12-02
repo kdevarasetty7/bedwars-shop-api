@@ -1,0 +1,9 @@
+{
+  "category": "potions",
+  "count": 3,
+  "items": [
+    { "id": "speed_pot", "name": "Speed II Potion (45s)", "category": "potions", "qty": 1, "cost": 1, "currency": "emerald", "description": "Fast strafing and bridge rushes." },
+    { "id": "jump_pot", "name": "Jump V Potion (45s)", "category": "potions", "qty": 1, "cost": 1, "currency": "emerald", "description": "Leap over walls and bed defenses." },
+    { "id": "invis_pot", "name": "Invisibility Potion (30s)", "category": "potions", "qty": 1, "cost": 2, "currency": "emerald", "description": "Hides player model and armor for stealth bed breaks." }
+  ]
+}
