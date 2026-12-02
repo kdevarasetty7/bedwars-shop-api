@@ -1,0 +1,10 @@
+{
+  "category": "melee",
+  "count": 4,
+  "items": [
+    { "id": "stone_sword", "name": "Stone Sword", "category": "melee", "qty": 1, "cost": 10, "currency": "iron", "description": "Cheap early-game damage upgrade over Wooden Sword." },
+    { "id": "iron_sword", "name": "Iron Sword", "category": "melee", "qty": 1, "cost": 7, "currency": "gold", "description": "Reliable mid-game melee weapon." },
+    { "id": "diamond_sword", "name": "Diamond Sword", "category": "melee", "qty": 1, "cost": 4, "currency": "emerald", "description": "Highest base melee damage." },
+    { "id": "kb_stick", "name": "Knockback Stick (KB I)", "category": "melee", "qty": 1, "cost": 5, "currency": "gold", "description": "Knocks opponents off bridges effortlessly." }
+  ]
+}
