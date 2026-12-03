@@ -77,3 +77,6 @@ for item in items:
 2. Open **Settings → Pages**.
 3. Under **Build and deployment → Source**, select **Deploy from a branch**.
 4. Choose **`main`** and **`/ (root)`**, then click **Save**.
+
+
+Note: This repository is not partnered or sponsered by anyone, just an information, ready-to-use data (with permisson) for any server BEDWARS API token
